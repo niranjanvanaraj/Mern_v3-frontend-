@@ -1,4 +1,4 @@
-import {React,useState,useEffect} from 'react'
+import {useState,useEffect} from 'react'
 
 const Count = () => {
     const [count,setcount]=useState(0);
