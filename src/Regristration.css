@@ -1,0 +1,15 @@
+.input_fields{
+    display: flex;
+    flex-direction: column;
+    margin-left: 1%;
+    margin-top: 5%;
+    padding: 3%;
+    width : 20%;
+
+}
+.register{
+    background-image: linear-gradient(rgba(186, 207, 220, 0.85), rgba(209, 195, 195, 0.85)),url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi_Thw-E4wnlBUrUvEHtu8qyuy-pdb93MoMTQg8eFx31n-LWm-oitE8E0&s=10);
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}

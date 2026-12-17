@@ -85,7 +85,6 @@ function Mec() {
   ); 
 } 
 
-
 export default Mec;
 
 

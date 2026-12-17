@@ -4,13 +4,28 @@ import {React,  useState, useEffect } from 'react';
 import {Routes, Route, Link } from "react-router-dom"
 import axios from 'axios';
 
-import UserList from "./UserList";
+import Datasharing from './Datasharing';
+import Addproduct from './Addproduct';
+import Ordertracking from './Ordertracking';
+import Addproducts2 from './Addproducts2';
 
 function App() {
   return (
     <div>
-      <h1>User Directory</h1>
-      <UserList />
+      <nav>
+        <Link to='/'>Home</Link> &nbsp;
+        <Link to='/Addproduct'>Add Product</Link> &nbsp;
+        <Link to='/Ordertracking'>Track Order</Link> &nbsp;
+        <Link to='/Updateproduct'>Update Product</Link> &nbsp;
+      </nav>
+      <h1>Mini E-commerce site</h1>
+      <Routes>
+        <Route path='/' element={<Addproduct/>} />
+        <Route path='/Addproduct' element={<Addproducts2 />} />
+        <Route path='/Ordertracking' element={<Ordertracking/>} />
+        <Route path='/Updateproduct' element={<Datasharing/>} />
+      </Routes>
+      
     </div>
   );
 }

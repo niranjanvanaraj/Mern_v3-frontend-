@@ -1,0 +1,25 @@
+.inputdata{
+    width: 45%;
+    height: 280px;
+    border-radius: 5px;
+    border: 1px solid #b62e2e;
+    background-color: #c8c3c3;
+    padding: 10px;
+    margin: 20px;
+
+}
+.datadisplay{
+   display: flex;
+   flex-direction: row;
+   justify-content: space-around;
+   margin: 10px;
+   padding: 10px;
+}
+.ordertrack{
+    background-image: linear-gradient(rgba(69, 66, 66, 0.85), rgba(188, 185, 185, 0.85)),
+                    url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
